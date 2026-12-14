@@ -2,7 +2,7 @@ name: Publicar no Instagram
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # confere a cada 15 minutos
+    - cron: "7,22,37,52 * * * *"   # confere a cada 15 minutos
   workflow_dispatch:
     inputs:
       teste:
